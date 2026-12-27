@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORVEYRA Academy · Веб-дизайн и обучение работе в ORVEYRA</title>
+<meta name="description" content="Практический конспект для студентов направления «Реклама и дизайн». 16 лекций по веб-дизайну с редактором кода и 24 видеоурока по ORVEYRA.">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="font.css">
+<link rel="stylesheet" href="studio.css">
+<script defer src="guide.js"></script><script defer src="course.js"></script><script defer src="academy.js"></script></head>
+<body>
+<script>
+try {
+ const flag='orveyra.academy.orbit.v1';
+ if(!localStorage.getItem(flag)){
+  localStorage.setItem(flag,'1');
+  if(matchMedia('(prefers-reduced-motion:no-preference)').matches && !location.hash.replace('#home','')){
+   const el=document.createElement('div');
+   el.id='intro';el.setAttribute('aria-hidden','true');
+   el.innerHTML='<img width="220" height="220" alt="" src="art/orbit.webp">';
+   document.body.append(el);
+   const clear=()=>el.remove();
+   el.firstChild.onerror=clear;setTimeout(clear,1380);
+   addEventListener('hashchange',clear,{once:true});
+   addEventListener('keydown',clear,{once:true});
+   addEventListener('pointerdown',clear,{once:true});
+  }
+ }
+}catch{}
+</script><a class="skip" href="#main">К материалу</a>
+<header><div class="wrap bar">
+<a class="brand" href="#home"><img class="light" src="art/Graphite.svg" alt="ORVEYRA"><img class="dark" src="art/Porcelain.svg" alt="ORVEYRA"><span>Academy</span></a>
+<nav aria-label="Разделы"><a href="#course">Веб-дизайн</a><a href="#guide">Приложение</a><a href="#lab">Редактор</a><a href="#final">Тест</a></nav>
+<div class="tools"><a class="lang-link" id="switchLanguage" lang="en" aria-label="English" href="en/index.html">EN</a><button id="find" aria-label="Поиск по лекциям и урокам"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg></button><button id="theme" aria-label="Переключить тему"><svg viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 8.8 8.8 0 1 0 20.5 14Z"/></svg></button></div>
+</div></header>
+<p id="memory" class="wrap" hidden>Хранилище браузера недоступно. Прогресс останется только до закрытия страницы.</p>
+<main id="main" tabindex="-1"><noscript>Включите JavaScript для открытия конспекта и практики.</noscript></main>
+<footer><div class="wrap support"><strong>Обратная связь</strong><a href="https://docs.google.com/forms/d/e/1FAIpQLSdDXRxTao83W0lT-b-mz_8O4JD1CHH3t6EkyYEdS_aVYCryJw/viewform" target="_blank" rel="noopener noreferrer">Заявка в Google Forms ↗</a><a class="tg-brand btn line" target="_blank" rel="noopener noreferrer" href="https://t.me/orveyra?direct"><img src="art/telegram.svg" width="22" height="22" alt="">Написать в Telegram<span aria-hidden="true">↗</span></a><a class="tg-brand" target="_blank" rel="noopener noreferrer" href="https://t.me/orveyra"><img src="art/telegram.svg" width="22" height="22" alt="">Telegram · @orveyra<span aria-hidden="true">↗</span></a></div><div class="wrap"><a href="#home">ORVEYRA Academy</a><a href="credits.txt">Об источниках</a><a href="#pdf">PDF</a><a id="other" href="../orveyra-academic/index.html">Проект ORVEYRA ↗</a><a href="#course">Все лекции</a></div></footer>
+<dialog id="search" aria-label="Поиск по лекциям и урокам"><div><input type="search" id="query" placeholder="Поиск по лекциям и урокам" aria-label="Тема или термин"><button id="close" aria-label="Закрыть">×</button></div><div id="results"></div></dialog>
+</body></html>

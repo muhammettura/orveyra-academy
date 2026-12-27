@@ -1,0 +1,22 @@
+ORVEYRA · Academy · Материалы Official Website 1.0
+
+Фирменный знак C «Орбита», надпись, пиктограммы и дизайн-система принадлежат комплекту ORVEYRA Brand Book 1.0. Для внешнего использования требуется согласование владельца. Снимки сделаны в демонстрационном режиме ORVEYRA 0.11.3. Руководства из поставки дополнены инструкцией по планировщику.
+
+Mist, Aurora и Dawn — оригинальные иллюстрации для проекта, созданные средствами OpenAI Image Generation. Сторонние фотографии не использованы. Шрифты Roboto Regular и Medium распространяются с лицензией SIL OFL 1.1 в файле fonts/OFL.txt.
+
+Orbit C, the lockup and the UI pictograms come from the ORVEYRA Brand Book 1.0. Brand use requires owner permission. The interface images use a fictional demo workspace from ORVEYRA 0.11.3. The included release guides are supplemented by a Planner handout.
+
+Mist, Aurora and Dawn were generated for this project with OpenAI Image Generation. No stock photography was added.
+
+Roboto. Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic).
+SIL Open Font License 1.1. See fonts/OFL.txt.
+
+
+Главы 01–24 и быстрый старт взяты из готовой англоязычной версии Video Production v1.0. Трейлер приведён в полном размере Full HD с исходными звуковыми дорожками. Видеоряд, оригинальная музыка и синтетические голоса сохранены без изменений. Текст шагов и субтитры основаны на сценариях и титрах Video Production v1.0. Веб-заставка создана из готовой анимации Orbit-Alpha.mov. Распространение требует согласования с правообладателем и проверки условий использования медиаматериалов.
+План курса «Реклама и дизайн» и порядок тем взяты со страницы преподавателя
+https://sites.google.com/view/365informatika/web-дизайн-и-frontend-разработка
+https://docs.google.com/document/d/1BGDInJwuszeLhBx8kpVOqXOCeePXPXfnPO1GXBx5wao/edit?usp=sharing
+
+Telegram · Official logo / Официальный логотип Telegram
+https://telegram.org/press
+The icon links to the ORVEYRA channel. The project is independent of Telegram.
